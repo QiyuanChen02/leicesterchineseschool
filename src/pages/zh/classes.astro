@@ -1,0 +1,51 @@
+---
+import PageLayout from "../../layouts/PageLayout.astro";
+import Table from "../../components/Table.astro";
+import { t } from "../../utils/i18n";
+
+const lang = (Astro.currentLocale || "en") as "en" | "zh";
+
+const classesTableHeaders = [
+  t("mandarinClass", lang),
+  t("level", lang),
+  t("time", lang),
+];
+
+const classesTableRows = [
+  ["1", t("gcse", lang), t("timeSlot", lang)],
+  ["2", t("year6Textbook6", lang), t("timeSlot", lang)],
+  ["3", t("year5Textbook5", lang), t("timeSlot", lang)],
+  ["4", t("year4Textbook4", lang), t("timeSlot", lang)],
+  ["5", t("year3Textbook3", lang), t("timeSlot", lang)],
+  ["6", t("year2Textbook2", lang), t("timeSlot", lang)],
+  ["7", t("year1Textbook1", lang), t("timeSlot", lang)],
+  ["8", t("preschoolReception", lang), t("timeSlot", lang)],
+  ["9", t("nonChineseBeginners", lang), t("timeSlot", lang)],
+  ["10", t("nonChineseIntermediate", lang), t("timeSlot", lang)],
+  ["11", t("hskAdults", lang), t("timeSlot", lang)],
+];
+---
+
+<PageLayout title={t("classesPageTitle", lang)}>
+  <h1 class="text-4xl font-bold text-gray-900 mb-8">
+    {t("classesPageHeading", lang)}
+  </h1>
+
+  <div class="prose prose-lg max-w-none space-y-8 text-gray-700">
+    <p>{t("classesIntro1", lang)}</p>
+    <p>{t("classesIntro2", lang)}</p>
+
+    <h2 class="text-2xl font-bold text-gray-900">
+      {t("classesTableTitle", lang)}
+    </h2>
+    <Table headers={classesTableHeaders} rows={classesTableRows} />
+
+    <h2 class="text-2xl font-bold text-gray-900">
+      {t("textBooksPageHeading", lang)}
+    </h2>
+    <p>{t("textbooksPurchase", lang)}</p>
+
+    <h2 class="text-2xl font-bold text-gray-900">{t("exams", lang)}</h2>
+    <p>{t("examsContent", lang)}</p>
+  </div>
+</PageLayout>

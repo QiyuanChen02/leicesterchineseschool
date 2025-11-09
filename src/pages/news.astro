@@ -1,0 +1,403 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import { t } from "../utils/i18n";
+
+const lang = (Astro.currentLocale || "en") as "en" | "zh";
+---
+
+<PageLayout title={t("newsPageTitle", lang)}>
+  <h1 class="text-4xl font-bold text-gray-900 mb-8">
+    {t("newsPageHeading", lang)}
+  </h1>
+
+  <div class="prose prose-lg max-w-none">
+    <!-- 2024 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2024</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          {t("newsletter2024", lang)}
+        </h3>
+        <a
+          href="/media/news/News letter 2024 Jan.pdf"
+          class="text-blue-600 hover:underline"
+        >
+          {t("downloadNewsletter", lang)}
+        </a>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          {t("cnyTitle", lang)}
+        </h3>
+        <a
+          href="/media/news/2024 Chinese New Year Celebration.pdf"
+          class="text-blue-600 hover:underline"
+        >
+          {t("cnyCelebration", lang)}
+        </a>
+      </div>
+    </section>
+
+    <!-- 2021 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2021</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">
+          {t("census2021", lang)}
+        </h3>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+          <img
+            src="/media/news/News_Jan2021_10.jpg"
+            alt="Census 2021"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/News_Jan2021_11.jpg"
+            alt="Census 2021"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/News_Jan2021_12.jpg"
+            alt="Census 2021"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/News_Jan2021_13.jpg"
+            alt="Census 2021"
+            class="w-full h-auto border rounded shadow"
+          />
+        </div>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-4">
+          Chinese Culture Winter Camp
+        </h3>
+        <p class="text-gray-700 mb-4">
+          On 19th of December 2020, 18 students and 4 of our staff members from
+          Leicester Sunday Chinese School participated in the Online Festival of
+          Chinese Culture Winter Camp organised by Jinan University in China and
+          coordinated by UKAPCE (UK Association for the Promotion of Chinese
+          Education). The participants fully embraced the programmes and
+          experienced a deepened understanding of the Chinese culture. The
+          photos below illustrate some of the best moments and artwork.
+        </p>
+
+        <div class="space-y-6">
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Chinese Calligraphy by Jiaai Lv
+            </p>
+            <img
+              src="/media/news/News_Jan2021_01.jpg"
+              alt="Chinese Calligraphy"
+              class="max-w-xs border rounded shadow"
+            />
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              The Art of Paper Cutting by Jingyi Zhang
+            </p>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Chinese Origami by Junling Zheng
+            </p>
+            <div class="flex gap-4 flex-wrap">
+              <img
+                src="/media/news/News_Jan2021_02.jpg"
+                alt="Chinese Origami"
+                class="max-w-xs border rounded shadow"
+              />
+              <img
+                src="/media/news/News_Jan2021_03.jpg"
+                alt="Chinese Origami"
+                class="max-w-xs border rounded shadow"
+              />
+            </div>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Dumplings Making by Yongzhuo Jiang and Jun Shen
+            </p>
+            <div class="flex gap-4 flex-wrap">
+              <img
+                src="/media/news/News_Jan2021_04.jpg"
+                alt="Dumpling Making"
+                class="max-w-xs border rounded shadow"
+              />
+              <img
+                src="/media/news/News_Jan2021_14.jpg"
+                alt="Dumpling Making"
+                class="max-w-xs border rounded shadow"
+              />
+            </div>
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Chinese Painting by Yingjia Chen
+            </p>
+            <img
+              src="/media/news/News_Jan2021_05.jpg"
+              alt="Chinese Painting"
+              class="max-w-xs border rounded shadow"
+            />
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Chinese Craft -- Chinese Zodiac by Zhongjie Li
+            </p>
+            <img
+              src="/media/news/News_Jan2021_06.jpg"
+              alt="Chinese Zodiac"
+              class="max-w-sm border rounded shadow"
+            />
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Classic Tomato and Egg Stir-Fry by Jingyi Zhang
+            </p>
+            <img
+              src="/media/news/News_Jan2021_07.jpg"
+              alt="Tomato and Egg Stir-Fry"
+              class="max-w-sm border rounded shadow"
+            />
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Artwork Collections by all participants
+            </p>
+            <img
+              src="/media/news/News_Jan2021_08.jpg"
+              alt="Artwork Collections"
+              class="max-w-md border rounded shadow"
+            />
+          </div>
+
+          <div>
+            <p class="font-semibold text-gray-800 mb-2">
+              Beverley Yeung has been named as Excellent Member of the Camp for
+              her hard study and outstanding performance
+            </p>
+            <img
+              src="/media/news/News_Jan2021_09.jpg"
+              alt="Excellent Member Certificate"
+              class="max-w-xs border rounded shadow"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2020 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2020</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          A Letter of Thanks (16th April) from Leicester Hospitals Charity
+        </h3>
+        <p class="text-gray-700">
+          We have received <a
+            href="/media/news/UHL Charity letter.pdf"
+            class="text-blue-600 hover:underline">a Letter</a
+          > of Thanks from Leicester Hospitals Charity for our donation of 4,840.00
+          pounds to support the welfare of patients and frontline staff.
+        </p>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          A Letter of Thanks from Leicestershire County Council
+        </h3>
+        <p class="text-gray-700">
+          We have received <a
+            href="/media/news/Cllr Nicholas Rushton letter.pdf"
+            class="text-blue-600 hover:underline">a Letter</a
+          > of Thanks from Leicestershire County Council for our fundraising effort
+          among the local Chinese community in Leicestershire to help buy face masks.
+        </p>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          24th February 2020 Donation to Wuhan, China
+        </h3>
+        <p class="text-gray-700 mb-4">
+          LCSS is working closely with Chinese Language and Culture Education
+          Foundation of China to launch a Fundraising Campaign to combat the
+          Covid-19 outbreak in China. The donation (16584.00 RMB) has been used
+          to purchase protective supplies, which have been donated to Wuchang
+          Hospital in Wuhan, China.
+        </p>
+        <p class="text-gray-700 mb-4">
+          Below are the Thanks Letter from Wuhan WuChang Hospital, and some
+          drawings from our students to support Wuhan!
+        </p>
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+          <img
+            src="/media/news/Covid19_002.jpg"
+            alt="Thanks Letter"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/Covid19_001.jpg"
+            alt="Student Drawing"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/Covid19_003.jpg"
+            alt="Student Drawing"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/Covid19_005.jpg"
+            alt="Student Drawing"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/Covid19_004.jpg"
+            alt="Student Drawing"
+            class="w-full h-auto border rounded shadow"
+          />
+          <img
+            src="/media/news/Covid19_006.jpg"
+            alt="Student Drawing"
+            class="w-full h-auto border rounded shadow"
+          />
+        </div>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          4th March 2020
+        </h3>
+        <p class="text-gray-700">
+          Mrs Yuan Chen visited North Mead Primary Academy on 4th March and gave
+          Chinese culture lessons to the school pupils to help them build and
+          develop their knowledge of China.
+        </p>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          24th January 2020
+        </h3>
+        <p class="text-gray-700">
+          Dr Jin Li and Mrs Yuan Chen have been invited by Highcross Leicester
+          to provide a training session to the staff in Chinese Etiquette.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2018 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2018</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">August 2018</h3>
+        <p class="text-gray-700">
+          Well done to our class of 2018 GCSE students. All 11 students have
+          achieved A/A*
+        </p>
+      </div>
+    </section>
+
+    <!-- 2014 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2014</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          School New Address
+        </h3>
+        <p class="text-gray-700">
+          From 31st August 2014, Leicester Chinese Sunday School will be moving
+          to Judgemeadow Community College.
+        </p>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          Linkup Project
+        </h3>
+        <p class="text-gray-700 mb-2"><strong>June 2014</strong></p>
+        <p class="text-gray-700">
+          Dr. Jinli Luo has visited the Coleman Primary School on the 30th June,
+          she has spent a morning tutoring the school in order to gain insight
+          on how the lessons were delivered at the school.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2013 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2013</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          Community Linkup Grant
+        </h3>
+        <p class="text-gray-700 mb-2"><strong>Dec 2013</strong></p>
+        <p class="text-gray-700 mb-4">
+          Leicester Chinese Sunday School together with the local Gujarati
+          School and Punjabi School have been given a grant in order to promote
+          the linkup between local complimentary schools by Leicester
+          Complimentary School Trust.
+        </p>
+        <p class="text-gray-700">
+          Dr. Jinli Luo visited the Gujarati School at Spinney Hill Primary
+          School on the 3rd Sept 2013. A lesson on 'A Brief Introduction of
+          Chinese Language' given by Dr. Luo was very well received.
+        </p>
+      </div>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          Community Linkup Cluster Project
+        </h3>
+        <p class="text-gray-700 mb-2"><strong>Feb 2013</strong></p>
+        <p class="text-gray-700 mb-4">
+          Supporting by the Leicester Complimentary School Trust the Linkup
+          Grant, our school has teamed up with the Punjabi school and Gujarati
+          school to form a cluster with the mainstream school, Judgemeadow
+          Community College based at city of Leicester to form a cluster, the
+          aim is to exchange teaching experiences with mainstream teachers.
+        </p>
+        <p class="text-gray-700">
+          Judgemeadow Community College has hosted a one day training for the
+          complimentary school teachers, so we had the opportunity to interact
+          with teachers at Judgemeadow and observe their language and science
+          lessons.
+        </p>
+      </div>
+    </section>
+
+    <!-- 2012 Section -->
+    <section class="mb-12">
+      <h2 class="text-3xl font-bold text-gray-900 mb-6">2012</h2>
+
+      <div class="mb-8">
+        <h3 class="text-2xl font-semibold text-gray-800 mb-3">
+          Lord Mayor Visit
+        </h3>
+        <p class="text-gray-700 mb-2"><strong>5th Dec 2012</strong></p>
+        <p class="text-gray-700">
+          The Lord Mayor of Leicester, Councillor Abdul Osman, visited our
+          school on 5th Dec 2012 and his visit received a warm welcome from our
+          pupils, parents and teachers.
+        </p>
+      </div>
+    </section>
+  </div>
+</PageLayout>

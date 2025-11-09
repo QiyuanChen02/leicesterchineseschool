@@ -1,0 +1,122 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import { t } from "../utils/i18n";
+
+interface Props {
+  lang?: "en" | "zh";
+}
+
+const { lang = "en" } = Astro.props;
+const currentPath = Astro.url.pathname;
+
+// Remove locale prefix from path to get the base path
+const getBasePath = (path: string) => {
+  if (path.startsWith("/zh/")) return path.substring(3);
+  if (path === "/zh") return "/";
+  return path;
+};
+
+const basePath = getBasePath(currentPath);
+---
+
+<header class="bg-white shadow-sm">
+  <!-- Language Switcher Banner -->
+  <div class="bg-gray-100 border-b">
+    <div class="container mx-auto px-4 py-2">
+      <div class="flex justify-end gap-2 text-sm">
+        <a
+          href={getRelativeLocaleUrl("en", basePath)}
+          class={`hover:text-blue-600 transition ${lang === "en" ? "font-bold text-blue-600" : "text-gray-600"}`}
+        >
+          English
+        </a>
+        <span class="text-gray-400">|</span>
+        <a
+          href={getRelativeLocaleUrl("zh", basePath)}
+          class={`hover:text-blue-600 transition ${lang === "zh" ? "font-bold text-blue-600" : "text-gray-600"}`}
+        >
+          中文版
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Logo Section with Background -->
+  <div
+    class="border-b bg-cover bg-center relative"
+    style="background-image: url('/media/cloudy-sky.jpg');"
+  >
+    <div class="container mx-auto px-4 py-8 relative z-10">
+      <div class="text-center">
+        <h1
+          class="text-4xl md:text-5xl font-medium text-white mb-2 drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]"
+          style="font-family: Arial, 'Liberation Sans', 'DejaVu Sans', 'Georgia', serif; font-stretch: condensed; text-shadow: 0 4px 16px rgba(0,0,50,0.8), 0 2px 4px rgba(0,0,50,0.7);"
+        >
+          Leicester Chinese Sunday School
+        </h1>
+        <h2
+          class="text-2xl md:text-4xl font-medium text-white drop-shadow-[0_4px_16px_rgba(0,0,0,0.8)]"
+          style="font-family: 'Noto Sans SC', 'Microsoft YaHei UI Light', 'STKaiti', 'KaiTi', 'Arial Narrow', Arial, sans-serif; font-stretch: condensed; text-shadow: 0 4px 16px rgba(0,0,50,0.8), 0 2px 4px rgba(0,0,50,0.7);"
+        >
+          莱斯特星期日中文学校
+        </h2>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="bg-blue-500 text-white">
+    <div class="container mx-auto px-4">
+      <ul class="flex flex-wrap items-center justify-start">
+        <li>
+          <a
+            href={getRelativeLocaleUrl(lang, "/")}
+            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath === "/" || currentPath === "/zh" || currentPath === "/zh/" ? "bg-blue-500" : ""}`}
+          >
+            {t("home", lang)}
+          </a>
+        </li>
+        <li>
+          <a
+            href={getRelativeLocaleUrl(lang, "/news")}
+            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/news") || currentPath.startsWith("/zh/news") ? "bg-blue-500" : ""}`}
+          >
+            {t("news", lang)}
+          </a>
+        </li>
+        <li>
+          <a
+            href={getRelativeLocaleUrl(lang, "/how-to-join")}
+            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/how-to-join") || currentPath.startsWith("/zh/how-to-join") ? "bg-blue-500" : ""}`}
+          >
+            {t("howToJoin", lang)}
+          </a>
+        </li>
+        <li>
+          <a
+            href={getRelativeLocaleUrl(lang, "/classes")}
+            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/classes") || currentPath.startsWith("/zh/classes") ? "bg-blue-500" : ""}`}
+          >
+            {t("classes", lang)}
+          </a>
+        </li>
+        <li>
+          <a
+            href={getRelativeLocaleUrl(lang, "/learning-resources")}
+            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/learning-resources") || currentPath.startsWith("/zh/learning-resources") ? "bg-blue-500" : ""}`}
+          >
+            {t("learningResources", lang)}
+          </a>
+        </li>
+        <li>
+          <a
+            href={getRelativeLocaleUrl(lang, "/contact")}
+            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/contact") || currentPath.startsWith("/zh/contact") ? "bg-blue-500" : ""}`}
+          >
+            {t("contactUs", lang)}
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+</header>

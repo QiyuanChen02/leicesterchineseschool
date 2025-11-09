@@ -1,0 +1,135 @@
+---
+import PageLayout from "../layouts/PageLayout.astro";
+import Table from "../components/Table.astro";
+import { t } from "../utils/i18n";
+
+const lang = (Astro.currentLocale || "en") as "en" | "zh";
+
+const textbooksTableHeaders = [t("level", lang), t("download", lang)];
+
+const textbooksTableRows = [
+  [
+    t("textbook1", lang),
+    `<a href="/media/learning-resources/book1.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook2", lang),
+    `<a href="/media/learning-resources/book2.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook3", lang),
+    `<a href="/media/learning-resources/book3.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook4", lang),
+    `<a href="/media/learning-resources/book4.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook5", lang),
+    `<a href="/media/learning-resources/book5.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook6", lang),
+    `<a href="/media/learning-resources/book6.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook7", lang),
+    `<a href="/media/learning-resources/book7.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook8", lang),
+    `<a href="/media/learning-resources/book8.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook9", lang),
+    `<a href="/media/learning-resources/book9.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook10", lang),
+    `<a href="/media/learning-resources/book10.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook11", lang),
+    `<a href="/media/learning-resources/book11.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+  [
+    t("textbook12", lang),
+    `<a href="/media/learning-resources/book12.pdf" class="text-blue-600 hover:text-blue-800 hover:underline">${t("downloadHere", lang)}</a>`,
+  ],
+];
+---
+
+<PageLayout title={t("learningResourcesPageTitle", lang)}>
+  <h1 class="text-4xl font-bold text-gray-900 mb-8">
+    {t("learningResourcesPageHeading", lang)}
+  </h1>
+
+  <div class="prose prose-lg max-w-none space-y-8 text-gray-700">
+    <!-- Introduction -->
+    <p class="text-xl">{t("learningResourcesIntro", lang)}</p>
+
+    <!-- Text Books Section -->
+    <section class="bg-blue-50 border border-blue-200 rounded-lg p-6 my-8">
+      <h2 class="text-3xl font-bold text-gray-900 mt-0 mb-4">
+        {t("textBooksHeading", lang)}
+      </h2>
+
+      <p class="mb-4">{t("textBooksDescription", lang)}</p>
+
+      <div class="bg-white border border-gray-200 rounded p-4 my-4">
+        <h3 class="text-xl font-semibold text-gray-900 mb-3">
+          {t("textBooksTableTitle", lang)}
+        </h3>
+        <Table headers={textbooksTableHeaders} rows={textbooksTableRows} />
+      </div>
+
+      <p class="mt-4">{t("textBooksPurchaseInfo", lang)}</p>
+    </section>
+
+    <!-- Writing Sheets Section -->
+    <section class="bg-green-50 border border-green-200 rounded-lg p-6 my-8">
+      <h2 class="text-3xl font-bold text-gray-900 mt-0 mb-4">
+        {t("writingSheetsHeading", lang)}
+      </h2>
+
+      <p class="mb-4">{t("writingSheetsDescription", lang)}</p>
+
+      <div class="grid md:grid-cols-2 gap-4 mt-6">
+        <div
+          class="bg-white border border-gray-200 rounded-lg p-4 hover:shadow-md transition"
+        >
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">
+            {t("fangge", lang)}
+          </h3>
+          <a
+            href="/media/learning-resources/FANGGE.pdf"
+            class="inline-block bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition"
+          >
+            {t("downloadPDF", lang)}
+          </a>
+        </div>
+
+        <div
+          class="bg-white border border-gray-200 rounded-lg p-4 hover:shadow-md transition"
+        >
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">
+            {t("tianzige", lang)}
+          </h3>
+          <a
+            href="/media/learning-resources/TianZiGe.pdf"
+            class="inline-block bg-green-600 text-white px-4 py-2 rounded hover:bg-green-700 transition"
+          >
+            {t("downloadPDF", lang)}
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Additional Info -->
+    <div class="bg-gray-50 border border-gray-200 rounded-lg p-6 my-8">
+      <p class="text-lg">
+        {t("learningResourcesConclusion", lang)}
+      </p>
+    </div>
+  </div>
+</PageLayout>

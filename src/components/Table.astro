@@ -1,0 +1,33 @@
+---
+interface Props {
+  headers: string[];
+  rows: (string | number)[][];
+}
+
+const { headers, rows } = Astro.props;
+---
+
+<div class="overflow-x-auto not-prose">
+  <table class="min-w-full border-collapse border border-gray-300">
+    <thead>
+      <tr class="bg-gray-200">
+        {
+          headers.map((header) => (
+            <th class="border border-gray-300 px-4 py-2 text-left">{header}</th>
+          ))
+        }
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((row, index) => (
+          <tr class={index % 2 === 0 ? "bg-white" : "bg-gray-50"}>
+            {row.map((cell) => (
+              <td class="border border-gray-300 px-4 py-2" set:html={cell} />
+            ))}
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+</div>
