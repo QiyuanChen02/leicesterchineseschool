@@ -1,43 +1,39 @@
-# Astro Starter Kit: Minimal
+# Leicester Chinese Sunday School Website
+
+A modern, bilingual (English/Chinese) website for Leicester Chinese Sunday School (LCSS), built with Astro and Tailwind CSS.
+
+## Purpose
+
+This project replaces the previously outdated website at [http://www.leicesterchinese.org.uk/](http://www.leicesterchinese.org.uk/) with a modern, responsive, and accessible web presence for the school.
+
+## Features
+
+- **Bilingual Support**: Full English and Chinese (Mandarin) translations
+- **Responsive Design**: Mobile-friendly layout using Tailwind CSS
+- **Fast Performance**: Built with Astro for optimal loading speeds
+
+## Getting Started
 
 ```sh
-npm create astro@latest -- --template minimal
+# Install dependencies
+npm install
+
+# Start development server
+npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## Tech Stack
 
-## 🚀 Project Structure
+- [Astro](https://astro.build) - Web framework
+- [Tailwind CSS](https://tailwindcss.com) - Styling
+- TypeScript - Type safety and i18n utilities
 
-Inside of your Astro project, you'll see the following folders and files:
+## About LCSS
 
-```text
-/
-├── public/
-├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
-```
-
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
-
-## 🧞 Commands
-
-All commands are run from the root of the project, from a terminal:
-
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
-
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Leicester Chinese Sunday School was founded in 1996 to provide Chinese language (Mandarin) and culture education for the next generation of ethnic Chinese and non-Chinese community members in Leicestershire.

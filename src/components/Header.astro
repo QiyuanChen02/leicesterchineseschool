@@ -44,7 +44,7 @@ const basePath = getBasePath(currentPath);
   <!-- Logo Section with Background -->
   <div
     class="border-b bg-cover bg-center relative"
-    style="background-image: url('/media/cloudy-sky.jpg');"
+    style="background-image: url('/media/cloudy-sky.avif');"
   >
     <div class="container mx-auto px-4 py-8 relative z-10">
       <div class="text-center">
@@ -65,13 +65,13 @@ const basePath = getBasePath(currentPath);
   </div>
 
   <!-- Navigation -->
-  <nav class="bg-blue-500 text-white">
+  <nav class="bg-blue-600 text-white">
     <div class="container mx-auto px-4">
       <ul class="flex flex-wrap items-center justify-start">
         <li>
           <a
             href={getRelativeLocaleUrl(lang, "/")}
-            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath === "/" || currentPath === "/zh" || currentPath === "/zh/" ? "bg-blue-500" : ""}`}
+            class={`block px-4 py-4 hover:bg-blue-700 transition ${currentPath === "/" || currentPath === "/zh" || currentPath === "/zh/" ? "bg-blue-600" : ""}`}
           >
             {t("home", lang)}
           </a>
@@ -79,7 +79,7 @@ const basePath = getBasePath(currentPath);
         <li>
           <a
             href={getRelativeLocaleUrl(lang, "/news")}
-            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/news") || currentPath.startsWith("/zh/news") ? "bg-blue-500" : ""}`}
+            class={`block px-4 py-4 hover:bg-blue-700 transition ${currentPath.startsWith("/news") || currentPath.startsWith("/zh/news") ? "bg-blue-600" : ""}`}
           >
             {t("news", lang)}
           </a>
@@ -87,7 +87,7 @@ const basePath = getBasePath(currentPath);
         <li>
           <a
             href={getRelativeLocaleUrl(lang, "/how-to-join")}
-            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/how-to-join") || currentPath.startsWith("/zh/how-to-join") ? "bg-blue-500" : ""}`}
+            class={`block px-4 py-4 hover:bg-blue-700 transition ${currentPath.startsWith("/how-to-join") || currentPath.startsWith("/zh/how-to-join") ? "bg-blue-500" : ""}`}
           >
             {t("howToJoin", lang)}
           </a>
@@ -95,7 +95,7 @@ const basePath = getBasePath(currentPath);
         <li>
           <a
             href={getRelativeLocaleUrl(lang, "/classes")}
-            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/classes") || currentPath.startsWith("/zh/classes") ? "bg-blue-500" : ""}`}
+            class={`block px-4 py-4 hover:bg-blue-700 transition ${currentPath.startsWith("/classes") || currentPath.startsWith("/zh/classes") ? "bg-blue-500" : ""}`}
           >
             {t("classes", lang)}
           </a>
@@ -103,7 +103,7 @@ const basePath = getBasePath(currentPath);
         <li>
           <a
             href={getRelativeLocaleUrl(lang, "/learning-resources")}
-            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/learning-resources") || currentPath.startsWith("/zh/learning-resources") ? "bg-blue-500" : ""}`}
+            class={`block px-4 py-4 hover:bg-blue-700 transition ${currentPath.startsWith("/learning-resources") || currentPath.startsWith("/zh/learning-resources") ? "bg-blue-500" : ""}`}
           >
             {t("learningResources", lang)}
           </a>
@@ -111,7 +111,7 @@ const basePath = getBasePath(currentPath);
         <li>
           <a
             href={getRelativeLocaleUrl(lang, "/contact")}
-            class={`block px-4 py-4 hover:bg-blue-600 transition ${currentPath.startsWith("/contact") || currentPath.startsWith("/zh/contact") ? "bg-blue-500" : ""}`}
+            class={`block px-4 py-4 hover:bg-blue-700 transition ${currentPath.startsWith("/contact") || currentPath.startsWith("/zh/contact") ? "bg-blue-500" : ""}`}
           >
             {t("contactUs", lang)}
           </a>
